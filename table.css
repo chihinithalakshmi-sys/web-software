@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background: white;
+    text-align: center;
+}
+.header{
+    padding: 15px;
+    background: black;
+    color: white;
+    border-radius: 5px;
+}
+table{
+    width: 70%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background: white;
+}
+th, td{
+    border: black;
+    padding: 15px 25px;
+}
+th{
+    background: black;
+    color: rgb(255, 255, 255);
+}
+tr:nth-child(odd){
+    background: rgb(159, 174, 179);
+
+}
+tr:hover{
+    background: black;
+    color: white;
+}
